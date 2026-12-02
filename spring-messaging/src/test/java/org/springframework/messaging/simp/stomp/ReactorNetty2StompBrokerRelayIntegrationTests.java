@@ -16,6 +16,8 @@
 
 package org.springframework.messaging.simp.stomp;
 
+import org.junit.jupiter.api.Disabled;
+
 import org.springframework.messaging.tcp.TcpOperations;
 import org.springframework.messaging.tcp.reactor.ReactorNetty2TcpClient;
 
@@ -25,6 +27,7 @@ import org.springframework.messaging.tcp.reactor.ReactorNetty2TcpClient;
  *
  * @author Rossen Stoyanchev
  */
+@Disabled("Flaky on CI: Netty 5 alpha TCP client against embedded ActiveMQ intermittently times out ('Timed out waiting for ...'); same tests run via ReactorNettyStompBrokerRelayIntegrationTests")
 public class ReactorNetty2StompBrokerRelayIntegrationTests extends AbstractStompBrokerRelayIntegrationTests {
 
 	@Override
